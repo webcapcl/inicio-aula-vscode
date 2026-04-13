@@ -1,0 +1,84 @@
+
+inicio = 'Olá Mundo'
+aluno = 'claudio'
+print(inicio)
+print(aluno)
+notas = [8.8, 8.9, 8.5]
+print(notas)
+
+#comando input pergunta seu nome,idade,peso
+#nome = input ('Qual o seu nome?')
+#idade= input ('Qual sua idade?' )
+#peso = input ('Qual éo seu peso?')
+
+#nome = 'claudio'
+#idade = 46
+#peso = 80.5
+#print(nome,idade,peso)
+
+
+#nome2 = input ('Qual o seu nome?')
+#mensagen = 'Prazer em te conhecer!' 
+#print('Olá' ,nome2,('!') , mensagen)
+
+numero3 = int(input('primeiro numero'))
+numero4 = int(input('segundo numero'))
+soma = numero3 + numero4
+print(f'As soma é {soma}')
+
+
+# Exemplos de f-string em Python
+nome = 'Cláudio'
+idade = 47
+mensagem = f"Fala pessoal!, meu nome é {nome} e eu tenho {idade} anos."
+print(mensagem)
+
+#Exemplo de expressão dentro de uma f-string
+
+a = 10
+b = 5
+#resultado = f'A soma de {a} e {b} é igual a {a + b}.'
+#print(resultado)
+print(f'A soma de {a} e {b} é igual a {a + b}.')
+
+
+#Exemplo de formatação de números com f-string
+
+valor = 1234.56789
+#limita o número de casas decimais para 2, arrendondando
+print(f'O valor é: {valor:.2f}')
+# dentro da chave com a variavel valor esta formatado com : mais (.2 que sigfica duas casas decimais) (f que signifa ponto flutuate)
+
+# Exemplo de f-string para saída de múltiplas linhas.
+# aspas triplas ''' permite pular quebras linhas com chaves nas posições especificas.
+
+nome ='Cláudio'
+idade = 47 
+profissao = 'analista de sistemas'
+signo = 'virgem'
+
+mensagem = f'''
+
+Olá {nome},
+
+Bem-vindo(a) ao nosso sistema!
+
+Aqui estão algumas informações sobre voçê:
+- Idade: {idade} anos
+- Profissão: {profissao}
+- Signo: {signo}
+
+Esperamos que voçê aproveite nossa plataforma!
+
+Atenciosamente,
+A equipe do sistema
+'''
+
+print(mensagem)
+
+
+# CARACTERES DE ESCAPE EM f.strings
+# Exemplo de uso de qubra de linha com \n em f-string
+nome = 'Cláudio'
+mensagem = f'Olá,{nome}! \nBem-vindo ao nosso sistema.'
+print(mensagem)
